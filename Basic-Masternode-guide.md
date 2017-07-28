@@ -3,7 +3,7 @@ You can do this with a windows wallet or a linux wallet.
 masternode genkey
 copy the generated code to a text file
 
-getaccountaddress 0
+> getaccountaddress 0
 copy the generated address to a text file
 
 encryptwallet "strong password" (don’t forget it)
